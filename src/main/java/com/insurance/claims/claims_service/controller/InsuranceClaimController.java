@@ -22,6 +22,8 @@ public class InsuranceClaimController {
 
     private final ClaimService claimService;
 
+    // claim Controllers
+
     // Explicit constructor to initialize the final service dependency
     public InsuranceClaimController(ClaimService claimService) {
         this.claimService = claimService;
